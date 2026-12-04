@@ -1,0 +1,30 @@
++----------------------------------------------------------------------+
+|                                                                      |
+|  A             A            A             A             A            |
+|                                                                      |
+|                                                                      |
+|  B    C    B    C    B     C    B    C    B    C    B     C    B     |
+|                                                                      |
+|                                                                      |
+|                                                                      |
+|         A            A             A             A             A     |
+|                                                                      |
+|                                                                      |
+|    B    C     B    C    B    C    B     C    B    C    B    C    B   |
+|                                                                      |
+|                                                                      |
+|  A             A            A             A             A            |
+|                                                                      |
+|                                                                      |
+|                                                                      |
++----------------------------------------------------------------------+
+
+Plot: 40 x 20 m (800 sq m), 5 rows
+
+  Map  Plant    Spacing  Count
+   A   Avocado      8 m     15
+   B   Banana       3 m     14
+   C   Coffee       3 m     12
+       Total                41
+
+Density: about 512 plants per hectare
